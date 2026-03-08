@@ -1,0 +1,302 @@
+/* ========================================
+   UEBER-UNS.CSS — Über uns Seite
+   ======================================== */
+
+/* ===== TIMELINE ===== */
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--space-md) 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--color-primary), var(--color-accent));
+    transform: translateX(-50%);
+}
+
+.timeline__item {
+    position: relative;
+    width: 50%;
+    padding: 0 var(--space-md) var(--space-lg);
+}
+
+.timeline__item:nth-child(odd) {
+    left: 0;
+    text-align: right;
+    padding-right: var(--space-lg);
+}
+
+.timeline__item:nth-child(even) {
+    left: 50%;
+    padding-left: var(--space-lg);
+}
+
+.timeline__dot {
+    position: absolute;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    background: var(--color-primary);
+    border: 3px solid var(--color-white);
+    border-radius: 50%;
+    box-shadow: var(--shadow-sm);
+    z-index: 2;
+}
+
+.timeline__item:nth-child(odd) .timeline__dot {
+    right: -8px;
+}
+
+.timeline__item:nth-child(even) .timeline__dot {
+    left: -8px;
+}
+
+.timeline__year {
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: var(--space-2xs);
+}
+
+.timeline__title {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-xs);
+}
+
+.timeline__text {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+}
+
+.timeline__img {
+    margin-top: var(--space-sm);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.timeline__img img {
+    width: 100%;
+    height: auto;
+}
+
+/* ===== PHILOSOPHY / VALUES ===== */
+.quote-block {
+    text-align: center;
+    padding: var(--space-lg);
+    position: relative;
+}
+
+.quote-block::before {
+    content: '"';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: Georgia, serif;
+    font-size: 8rem;
+    color: var(--color-primary);
+    opacity: 0.1;
+    line-height: 1;
+}
+
+.quote-block blockquote {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 600;
+    color: var(--color-black);
+    font-style: italic;
+    position: relative;
+    z-index: 1;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+}
+
+.value-card {
+    text-align: center;
+    padding: var(--space-md);
+}
+
+.value-card__icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto var(--space-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(200, 16, 46, 0.06);
+    border-radius: 50%;
+    color: var(--color-primary);
+}
+
+.value-card__icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.value-card h3 {
+    margin-bottom: var(--space-xs);
+    font-size: 1.1rem;
+}
+
+.value-card p {
+    color: var(--color-gray);
+    font-size: 0.93rem;
+}
+
+/* ===== AWARDS ===== */
+.awards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.award-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-md);
+    border: 1px solid rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    transition: all var(--transition-smooth);
+}
+
+.award-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.award-card__img {
+    flex-shrink: 0;
+    width: 120px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.award-card__img img {
+    width: 100%;
+    height: auto;
+}
+
+.award-card__body h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-xs);
+}
+
+.award-card__body p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+    margin-bottom: var(--space-sm);
+}
+
+.award-stats {
+    display: flex;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.award-stat {
+    text-align: center;
+}
+
+.award-stat__number {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1.2;
+}
+
+.award-stat__label {
+    font-size: 0.72rem;
+    color: var(--color-gray);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ===== CTA BANNER ===== */
+.cta-banner {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    border-radius: var(--radius-xl);
+    padding: var(--space-lg);
+    text-align: center;
+    color: var(--color-white);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+}
+
+.cta-banner h2 {
+    color: var(--color-white);
+    margin-bottom: var(--space-xs);
+    position: relative;
+}
+
+.cta-banner p {
+    color: rgba(255,255,255,0.85);
+    margin-bottom: var(--space-md);
+    font-size: 1.1rem;
+    position: relative;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline__item,
+    .timeline__item:nth-child(odd),
+    .timeline__item:nth-child(even) {
+        left: 0;
+        width: 100%;
+        padding-left: 50px;
+        padding-right: 0;
+        text-align: left;
+    }
+
+    .timeline__item:nth-child(odd) .timeline__dot,
+    .timeline__item:nth-child(even) .timeline__dot {
+        left: 12px;
+        right: auto;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .awards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .award-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}

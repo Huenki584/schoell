@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über uns — Schuh Schöll & Schuh Gerlach</title>
+    <meta name="description" content="Über 50 Jahre Schöll, über 100 Jahre Gerlach — unsere Geschichte, unsere Werte und unsere Auszeichnungen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/ueber-uns.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar--internal" role="navigation" aria-label="Hauptnavigation">
+        <div class="container">
+            <a href="index.html" class="navbar__logo" aria-label="Startseite">
+                <img src="images/logos/logo-main.png" alt="Schuh Schöll & Gerlach Logo" width="180" height="45">
+            </a>
+            <div class="navbar__nav" id="navMenu">
+                <a href="index.html" class="navbar__link">Startseite</a>
+                <a href="ueber-uns.html" class="navbar__link active">Über uns</a>
+                <a href="team.html" class="navbar__link">Team</a>
+                <a href="marken.html" class="navbar__link">Marken</a>
+                <a href="service.html" class="navbar__link">Service</a>
+                <div class="navbar__mobile-footer">
+                    <a href="standorte.html" class="navbar__mobile-cta">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Standorte & Kontakt
+                    </a>
+                    <a href="tel:+499721605100" class="navbar__mobile-contact">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        09721 / 605100
+                    </a>
+                </div>
+            </div>
+            <a href="standorte.html" class="navbar__cta">
+                Standorte
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button class="navbar__toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="page-hero__bg" style="background-image: url('images/hero/store-interior-1.jpg')"></div>
+        <div class="page-hero__overlay"></div>
+        <div class="page-hero__content">
+            <span class="overline">Unsere Geschichte</span>
+            <h1>Über 100 Jahre Leidenschaft für Schuhe</h1>
+            <p>Tradition trifft Moderne — zwei Häuser, eine Philosophie.</p>
+        </div>
+    </section>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Startseite</a>
+            <span>›</span>
+            <strong>Über uns</strong>
+        </div>
+    </div>
+
+    <!-- QUOTE BLOCK -->
+    <section class="section">
+        <div class="container container--narrow">
+            <div class="quote-block reveal">
+                <blockquote>„...in modischen Schuhen wohlfühlen!"</blockquote>
+                <div class="divider" style="margin-top: var(--space-md);"></div>
+                <p style="margin-top: var(--space-sm); color: var(--color-gray);">Bei uns kaufen Sie Wellness für Ihre Füße. Unser Sortiment umfasst Mode, Trends, Qualität und gutes Preis-Leistungs-Verhältnis — ergänzt durch Textilien, Pflegeprodukte und Accessoires.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section section--gray">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="overline">Meilensteine</span>
+                <h2>Unsere Geschichte</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline__item reveal-left">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">Vor über 100 Jahren</span>
+                    <h3 class="timeline__title">Gründung Schuh Gerlach</h3>
+                    <p class="timeline__text">In Bad Kissingen wird der Grundstein für eine über 100-jährige Tradition im Schuhhandel gelegt. Schuh Gerlach am Marktplatz wird zur festen Institution.</p>
+                </div>
+
+                <div class="timeline__item reveal-right">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">Vor über 50 Jahren</span>
+                    <h3 class="timeline__title">Gründung Schuh Schöll</h3>
+                    <p class="timeline__text">In der Rückertstraße in Schweinfurt eröffnet Schuh Schöll und etabliert sich schnell als kompetentes Fachgeschäft für modische Schuhe.</p>
+                </div>
+
+                <div class="timeline__item reveal-left">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">Zusammenführung</span>
+                    <h3 class="timeline__title">Schöll GmbH — Zwei Häuser, eine Familie</h3>
+                    <p class="timeline__text">Unter der Führung von Geschäftsführer Axel Schöll werden beide Häuser zur Schöll GmbH vereint. Dieselbe Qualität, derselbe Service — an zwei Standorten.</p>
+                </div>
+
+                <div class="timeline__item reveal-right">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">2021</span>
+                    <h3 class="timeline__title">Auszeichnung „Top Geschäft Bayern"</h3>
+                    <p class="timeline__text">Der Handelsverband Bayern zeichnet beide Filialen mit dem Qualitätssiegel aus — für herausragende Kundennähe, Beratung und Warenpräsentation.</p>
+                    <div class="timeline__img">
+                        <img src="images/hero/store-interior-2.jpg" alt="Auszeichnung Übergabe" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="timeline__item reveal-left">
+                    <div class="timeline__dot"></div>
+                    <span class="timeline__year">2023</span>
+                    <h3 class="timeline__title">Wiedereröffnung nach Umbau</h3>
+                    <p class="timeline__text">Die Filiale in Schweinfurt erstrahlt in neuem Glanz. Modernste Ladenpräsentation trifft auf bewährte Beratungskompetenz.</p>
+                    <div class="timeline__img">
+                        <img src="images/hero/hero-store-1.jpg" alt="Schuh Schöll nach Umbau" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="section">
+        <div class="container container--narrow">
+            <div class="section-header reveal">
+                <span class="overline">Was uns antreibt</span>
+                <h2>Unsere Werte</h2>
+            </div>
+
+            <div class="values-grid stagger">
+                <div class="value-card reveal">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </div>
+                    <h3>Persönliche Beratung</h3>
+                    <p>Geschultes Fachpersonal mit regelmäßigen Schulungen durch Marken-Spezialisten.</p>
+                </div>
+
+                <div class="value-card reveal">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                    </div>
+                    <h3>Qualitätsmarken</h3>
+                    <p>Nur ausgewählte Premium-Marken, die unseren hohen Ansprüchen genügen.</p>
+                </div>
+
+                <div class="value-card reveal">
+                    <div class="value-card__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg>
+                    </div>
+                    <h3>Familiäre Atmosphäre</h3>
+                    <p>Bei uns sind Sie kein Kunde — Sie sind Gast. Wir nehmen uns Zeit für Sie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="section section--gray">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="overline">Ausgezeichnet</span>
+                <h2>Unsere Auszeichnungen</h2>
+            </div>
+
+            <div class="awards-grid stagger">
+                <div class="award-card reveal">
+                    <div class="award-card__img">
+                        <img src="images/certs/topgeschaeft.png" alt="Top Geschäft Bayern Siegel" loading="lazy">
+                    </div>
+                    <div class="award-card__body">
+                        <h3>Top Geschäft Bayern</h3>
+                        <p>Ausgezeichnet vom Handelsverband Bayern für herausragende Kundennähe, Beratungskompetenz und kundenorientierte Warenpräsentation.</p>
+                    </div>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-card__img">
+                        <img src="images/certs/kundenspiegel.jpg" alt="Kundenspiegel Schweinfurt" loading="lazy">
+                    </div>
+                    <div class="award-card__body">
+                        <h3>Platz 1 — Kundenspiegel</h3>
+                        <p>Bestbewertet beim Kundenspiegel Schweinfurt mit Top-Ergebnissen in allen Kategorien.</p>
+                        <div class="award-stats">
+                            <div class="award-stat">
+                                <span class="award-stat__number" data-count="92.9" data-suffix="%">0%</span>
+                                <span class="award-stat__label">Freundlichkeit</span>
+                            </div>
+                            <div class="award-stat">
+                                <span class="award-stat__number" data-count="91" data-suffix="%">0%</span>
+                                <span class="award-stat__label">Beratung</span>
+                            </div>
+                            <div class="award-stat">
+                                <span class="award-stat__number" data-count="88.8" data-suffix="%">0%</span>
+                                <span class="award-stat__label">Zufriedenheit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-banner reveal-scale">
+                <h2>Lernen Sie unser Team kennen</h2>
+                <p>Die Menschen hinter Schöll & Gerlach — kompetent, freundlich und immer für Sie da.</p>
+                <a href="team.html" class="btn btn--white btn--lg">
+                    Zum Team
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <img src="images/logos/logo-main.png" alt="Schöll Gerlach Logo" class="footer__logo">
+                    <p>Seit über 50 Jahren Ihr Schuhfachgeschäft in Franken. Qualität, Beratung und Leidenschaft — in modischen Schuhen wohlfühlen.</p>
+                </div>
+                <div class="footer__col">
+                    <h4>Navigation</h4>
+                    <div class="footer__links">
+                        <a href="index.html">Startseite</a>
+                        <a href="ueber-uns.html">Über uns</a>
+                        <a href="team.html">Unser Team</a>
+                        <a href="marken.html">Marken</a>
+                        <a href="service.html">Service</a>
+                        <a href="standorte.html">Standorte</a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4>Öffnungszeiten</h4>
+                    <div class="footer__hours">
+                        <div class="footer__hours-row"><span>Mo–Fr</span><span>9:30 – 18:00</span></div>
+                        <div class="footer__hours-row"><span>Sa</span><span>9:30 – 16:00</span></div>
+                        <div class="footer__hours-row"><span>So</span><span>Geschlossen</span></div>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4>Kontakt</h4>
+                    <a href="tel:+499721605100" class="footer__contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        09721 / 605100
+                    </a>
+                    <a href="mailto:schuh-schoell@gmx.de" class="footer__contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        schuh-schoell@gmx.de
+                    </a>
+                    <a href="standorte.html" class="footer__contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Schweinfurt & Bad Kissingen
+                    </a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 Schöll GmbH. Alle Rechte vorbehalten.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Impressum</a>
+                    <a href="#">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

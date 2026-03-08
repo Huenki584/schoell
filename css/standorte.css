@@ -1,0 +1,252 @@
+/* ========================================
+   STANDORTE.CSS — Filialen & Kontakt
+   ======================================== */
+
+/* ===== LOCATION SECTIONS ===== */
+.location-section {
+    padding: var(--space-xl) 0;
+}
+
+.location-section:nth-child(even) {
+    background: var(--color-light);
+}
+
+.location-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+    align-items: start;
+}
+
+.location-layout--reverse {
+    direction: rtl;
+}
+
+.location-layout--reverse > * {
+    direction: ltr;
+}
+
+.location-info {
+    padding: var(--space-sm) 0;
+}
+
+.location-info__name {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-black);
+    margin-bottom: var(--space-xs);
+}
+
+.location-info__status {
+    margin-bottom: var(--space-md);
+}
+
+.open-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.4rem 1rem;
+    border-radius: var(--radius-full);
+    background: var(--color-light);
+}
+
+.open-status--open {
+    color: #16a34a;
+    background: rgba(22, 163, 74, 0.08);
+}
+
+.open-status--closed {
+    color: var(--color-primary);
+    background: rgba(200, 16, 46, 0.08);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.status-dot--open {
+    background: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+    animation: pulse 2s infinite;
+}
+
+.status-dot--closed {
+    background: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.2);
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2); }
+    50% { box-shadow: 0 0 0 6px rgba(22, 163, 74, 0.1); }
+}
+
+/* ===== DETAILS LIST ===== */
+.location-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.location-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
+
+.location-detail__icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(200, 16, 46, 0.08);
+    border-radius: var(--radius-md);
+    color: var(--color-primary);
+}
+
+.location-detail__icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.location-detail__content h4 {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-black);
+    margin-bottom: 0.2rem;
+}
+
+.location-detail__content p,
+.location-detail__content a {
+    font-size: 0.95rem;
+    color: var(--color-gray);
+}
+
+.location-detail__content a:hover {
+    color: var(--color-primary);
+}
+
+/* ===== HOURS TABLE ===== */
+.hours-table {
+    width: 100%;
+    margin-top: 0.3rem;
+}
+
+.hours-table tr {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+
+.hours-table tr:last-child {
+    border-bottom: none;
+}
+
+.hours-table td {
+    font-size: 0.93rem;
+    color: var(--color-gray);
+}
+
+.hours-table td:first-child {
+    font-weight: 500;
+    color: var(--color-dark);
+}
+
+/* ===== MAP EMBED ===== */
+.location-map {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+.location-map iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    display: block;
+}
+
+.location-map img {
+    width: 100%;
+    height: auto;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.location-actions {
+    display: flex;
+    gap: var(--space-xs);
+    margin-top: var(--space-md);
+    flex-wrap: wrap;
+}
+
+/* ===== OPENING HOURS HIGHLIGHT ===== */
+.hours-highlight {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+.hours-highlight__grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: var(--space-lg);
+    align-items: center;
+    max-width: 700px;
+    margin: var(--space-md) auto 0;
+}
+
+.hours-highlight__divider {
+    width: 1px;
+    height: 80px;
+    background: var(--color-light);
+}
+
+.hours-highlight__col h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-xs);
+}
+
+.hours-highlight__col p {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .location-layout,
+    .location-layout--reverse {
+        grid-template-columns: 1fr;
+        direction: ltr;
+    }
+
+    .location-map iframe {
+        height: 300px;
+    }
+
+    .hours-highlight__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .hours-highlight__divider {
+        width: 80px;
+        height: 1px;
+        margin: 0 auto;
+    }
+}

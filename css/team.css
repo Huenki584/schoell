@@ -1,0 +1,221 @@
+/* ========================================
+   TEAM.CSS — Team Seite
+   ======================================== */
+
+/* ===== TEAM GRID ===== */
+.team-section {
+    padding-bottom: var(--space-md);
+}
+
+.team-section__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.team-section__header h2 {
+    font-size: 1.6rem;
+}
+
+.team-section__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.8rem;
+    background: rgba(200, 16, 46, 0.08);
+    border-radius: var(--radius-full);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    white-space: nowrap;
+}
+
+.team-section__badge svg {
+    width: 14px;
+    height: 14px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-md);
+}
+
+/* ===== TEAM CARD ===== */
+.team-card {
+    text-align: center;
+    transition: all var(--transition-smooth);
+    padding: var(--space-sm);
+    border-radius: var(--radius-lg);
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+}
+
+.team-card__avatar {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto var(--space-sm);
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--color-light);
+    transition: all var(--transition-smooth);
+}
+
+.team-card:hover .team-card__avatar {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(200, 16, 46, 0.15);
+}
+
+.team-card__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.team-card:hover .team-card__avatar img {
+    transform: scale(1.08);
+}
+
+.team-card__name {
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--color-black);
+    margin-bottom: 0.2rem;
+}
+
+.team-card__role {
+    font-size: 0.85rem;
+    color: var(--color-gray);
+}
+
+/* ===== ACTION GALLERY ===== */
+.gallery-section {
+    background: var(--color-black);
+    padding: var(--space-xl) 0;
+    overflow: hidden;
+}
+
+.gallery-section .section-header h2 {
+    color: var(--color-white);
+}
+
+.gallery-section .section-header p {
+    color: var(--color-gray-light);
+}
+
+.scroll-gallery {
+    position: relative;
+}
+
+.scroll-gallery__track {
+    display: flex;
+    gap: var(--space-sm);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding: var(--space-sm) var(--container-padding);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.scroll-gallery__track::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-gallery__item {
+    flex-shrink: 0;
+    width: 300px;
+    aspect-ratio: 4/3;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    scroll-snap-align: start;
+    position: relative;
+}
+
+.scroll-gallery__item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-smooth);
+}
+
+.scroll-gallery__item:hover img {
+    transform: scale(1.05);
+}
+
+.scroll-gallery__nav {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+.scroll-gallery__prev,
+.scroll-gallery__next {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.scroll-gallery__prev:hover,
+.scroll-gallery__next:hover {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.scroll-gallery__prev svg,
+.scroll-gallery__next svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-sm);
+    }
+
+    .team-card__avatar {
+        width: 140px;
+        height: 140px;
+    }
+
+    .scroll-gallery__item {
+        width: 260px;
+    }
+
+    .team-section__header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-card__avatar {
+        width: 120px;
+        height: 120px;
+    }
+}
